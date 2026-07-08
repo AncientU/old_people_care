@@ -1,0 +1,45 @@
+{
+  "permission": {
+    "scope.bluetooth": {
+      "desc": "扫描华为手环采集心率数据"
+    },
+    "scope.userLocation": {
+      "desc": "辅助安卓手机扫描蓝牙手环"
+    }
+  },
+  "pages": [
+    "pages/login/login",
+    "pages/overview/overview",
+    "pages/monitor/monitor",
+    "pages/remind/remind"
+  ],
+  "window": {
+    
+      "navigationBarTitleText": "用药提醒",
+      "navigationBarBackgroundColor": "#ffffff",
+      "navigationBarTextStyle": "black",
+      "safeArea": {
+        "bottom": true
+      
+    }
+   
+  },
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#3674d9",
+    "list": [
+      {
+        "pagePath": "pages/overview/overview",
+        "text": "信息总览"
+      },
+      {
+        "pagePath": "pages/monitor/monitor",
+        "text": "视频监控"
+      },
+      {
+        "pagePath": "pages/remind/remind",
+        "text": "用药提醒"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+.form text {
+  font-weight: 500;
+}
+.list {
+  margin-top: 30rpx;
+}
+.list view {
+  background: #fff;
+  padding: 20rpx;
+  border-radius: 10rpx;
+  margin-bottom: 12rpx;
+}

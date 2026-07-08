@@ -1,0 +1,10 @@
+.card-top text {
+  font-size: 34rpx;
+  font-weight: 500;
+}
+scroll-view view {
+  line-height: 2;
+  font-size: 28rpx;
+  color: #444;
+  border-bottom: 1rpx solid #f0f0f0;
+}

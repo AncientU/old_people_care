@@ -1,0 +1,42 @@
+<view class="container">
+  <view class="header">
+    <text class="title">老人健康看护总览</text>
+    <text class="desc">实时查看健康、用药、报警记录</text>
+  </view>
+
+  <!-- 蓝牙心率模块 -->
+  <view class="card">
+    <view class="card-top">
+      <text>❤️ 健康监测数据</text>
+      <button bindtap="addHealth" size="mini">录入数据</button>
+    </view>
+    <button wx:if="{{bleStatus === 'close'}}" bindtap="openBluetooth">开启蓝牙采集手环心率</button>
+    <block wx:if="{{bleStatus === 'connected'}}">
+      <text>当前实时心率：{{currentHeartRate}} 次/分</text>
+      <button bindtap="stopBluetooth">关闭蓝牙</button>
+    </block>
+    <scroll-view scroll-y style="height:200rpx;margin-top:20rpx;">
+      <block wx:for="{{healthList}}" wx:key="_id">
+        <view>心率：{{item.heartRate}} | 时间：{{item.createTime}}</view>
+      </block>
+    </scroll-view>
+  </view>
+
+  <view class="card">
+    <text>💊 已存用药计划</text>
+    <scroll-view scroll-y style="height:150rpx;">
+      <block wx:for="{{drugList}}" wx:key="_id">
+        <view>{{item.drugName}} {{item.remindTime}}</view>
+      </block>
+    </scroll-view>
+  </view>
+
+  <view class="card">
+    <text>⚠️ 异常报警记录</text>
+    <scroll-view scroll-y style="height:150rpx;">
+      <block wx:for="{{alarmList}}" wx:key="_id">
+        <view>{{item.content}} {{item.time}}</view>
+      </block>
+    </scroll-view>
+  </view>
+</view>

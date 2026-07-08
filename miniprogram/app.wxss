@@ -1,0 +1,60 @@
+page {
+  background-color: #f5f7fa;
+  padding: 20rpx;
+  font-size: 30rpx;
+  color: #333;
+}
+.container {
+  width: 100%;
+}
+.header {
+  background: linear-gradient(135deg, #3674d9, #5090f0);
+  color: #fff;
+  padding: 40rpx 30rpx;
+  border-radius: 16rpx;
+  margin-bottom: 30rpx;
+}
+.title {
+  font-size: 42rpx;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 10rpx;
+}
+.desc {
+  font-size: 26rpx;
+  opacity: 0.9;
+}
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 25rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0,0,0,0.06);
+}
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+input {
+  border: 1rpx solid #e5e7eb;
+  border-radius: 10rpx;
+  padding: 22rpx;
+  margin: 15rpx 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+button {
+  margin: 12rpx 0;
+  border-radius: 10rpx;
+}
+button::after {
+  border: none;
+}
+scroll-view {
+  border: 1rpx solid #eee;
+  border-radius: 10rpx;
+  padding: 15rpx;
+  margin-top: 15rpx;
+}

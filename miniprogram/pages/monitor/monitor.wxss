@@ -1,0 +1,8 @@
+camera {
+  border-radius: 16rpx;
+  overflow: hidden;
+}
+image {
+  border: 1rpx solid #eee;
+  border-radius: 10rpx;
+}
